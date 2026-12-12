@@ -7,6 +7,7 @@ LINE = (
 
 
 def main():
+    assert len(LINE) <= 200, "entry line exceeds the 200-character limit"
     print(LINE)
     try:
         os.makedirs("/output", exist_ok=True)
